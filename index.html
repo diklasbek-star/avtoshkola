@@ -1,0 +1,1596 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Учеба в автошколе на права. Курсы вождения по выгодной цене. Филиалы в каждом районе Москвы. Опытные инструкторы">
+    <title>Автошкола Блиц в Москве - обучение на права категории b по доступной цене</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #ff6b00;
+            --primary-dark: #e55a00;
+            --secondary: #2c3e50;
+            --light: #f8f9fa;
+            --dark: #343a40;
+            --gray: #6c757d;
+            --light-gray: #e9ecef;
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: var(--secondary);
+            font-weight: 700;
+            font-size: 24px;
+        }
+        
+        .logo img {
+            height: 50px;
+            margin-right: 10px;
+        }
+        
+        .contact-info {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+        
+        .phone a {
+            color: var(--secondary);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 18px;
+            transition: var(--transition);
+        }
+        
+        .phone a:hover {
+            color: var(--primary);
+        }
+        
+        .callback-btn {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .callback-btn:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+        
+        .email a {
+            color: var(--gray);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .email a:hover {
+            color: var(--primary);
+        }
+        
+        nav {
+            background-color: var(--secondary);
+            padding: 0;
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            position: relative;
+        }
+        
+        .nav-menu > li {
+            position: relative;
+        }
+        
+        .nav-menu > li > a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            display: block;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        
+        .nav-menu > li > a:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        .dropdown-menu {
+            position: absolute;
+            background-color: white;
+            min-width: 220px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: var(--transition);
+            z-index: 100;
+            border-radius: 0 0 5px 5px;
+            overflow: hidden;
+        }
+        
+        .dropdown:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        
+        .dropdown-menu li {
+            list-style: none;
+            border-bottom: 1px solid var(--light-gray);
+        }
+        
+        .dropdown-menu li:last-child {
+            border-bottom: none;
+        }
+        
+        .dropdown-menu li a {
+            color: var(--dark);
+            text-decoration: none;
+            padding: 12px 20px;
+            display: block;
+            transition: var(--transition);
+        }
+        
+        .dropdown-menu li a:hover {
+            background-color: var(--light-gray);
+            color: var(--primary);
+        }
+        
+        .burger-menu {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--secondary);
+            font-size: 24px;
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+        
+        .hero p {
+            font-size: 20px;
+            max-width: 700px;
+            margin: 0 auto 40px;
+        }
+        
+        .lead-form {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 500px;
+            margin: 0 auto;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .form-title {
+            color: var(--secondary);
+            margin-bottom: 20px;
+            font-size: 22px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        
+        .submit-btn {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            width: 100%;
+            padding: 15px;
+            border-radius: 5px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .submit-btn:hover {
+            background-color: var(--primary-dark);
+        }
+        
+        /* Section Styles */
+        section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-title h2 {
+            color: var(--secondary);
+            font-size: 36px;
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 70px;
+            height: 3px;
+            background-color: var(--primary);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .section-title p {
+            color: var(--gray);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        /* About Section */
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+        
+        .about-text {
+            flex: 1;
+        }
+        
+        .about-text h3 {
+            color: var(--secondary);
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+        
+        .about-text p {
+            margin-bottom: 20px;
+            font-size: 17px;
+        }
+        
+        .about-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* Services Section */
+        .services {
+            background-color: var(--light);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .service-icon {
+            background-color: rgba(255, 107, 0, 0.1);
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: var(--primary);
+            font-size: 32px;
+        }
+        
+        .service-card h3 {
+            color: var(--secondary);
+            margin-bottom: 15px;
+        }
+        
+        /* Team Section */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .team-card {
+            text-align: center;
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+        
+        .team-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .team-img {
+            height: 250px;
+            overflow: hidden;
+        }
+        
+        .team-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .team-card:hover .team-img img {
+            transform: scale(1.05);
+        }
+        
+        .team-info {
+            padding: 20px;
+        }
+        
+        .team-info h3 {
+            color: var(--secondary);
+            margin-bottom: 5px;
+        }
+        
+        .team-info p {
+            color: var(--primary);
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+        
+        /* Branches Section */
+        .branches {
+            background-color: var(--light);
+        }
+        
+        .branches-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .branch-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+        
+        .branch-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .branch-icon {
+            background-color: rgba(44, 62, 80, 0.1);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            color: var(--secondary);
+            font-size: 24px;
+        }
+        
+        .branch-card h3 {
+            color: var(--secondary);
+            margin-bottom: 10px;
+        }
+        
+        .branch-card p {
+            color: var(--gray);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        
+        /* Reviews Section */
+        .reviews-slider {
+            position: relative;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+        
+        .reviews-container {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+        
+        .review-card {
+            flex: 0 0 100%;
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin: 0 15px;
+        }
+        
+        .review-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .review-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-right: 15px;
+        }
+        
+        .review-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .review-info h4 {
+            color: var(--secondary);
+            margin-bottom: 5px;
+        }
+        
+        .stars {
+            color: #ffc107;
+        }
+        
+        .add-review-btn {
+            display: block;
+            margin: 40px auto 0;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .add-review-btn:hover {
+            background-color: var(--primary-dark);
+        }
+        
+        /* FAQ Section */
+        .faq {
+            background-color: var(--light);
+        }
+        
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            background-color: white;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        .faq-question {
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-weight: 600;
+            color: var(--secondary);
+        }
+        
+        .faq-question i {
+            transition: var(--transition);
+        }
+        
+        .faq-item.active .faq-question i {
+            transform: rotate(45deg);
+        }
+        
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+        
+        .faq-item.active .faq-answer {
+            padding: 0 20px 20px;
+            max-height: 500px;
+        }
+        
+        /* Contacts Page */
+        .breadcrumbs {
+            padding: 20px 0;
+            background-color: var(--light);
+        }
+        
+        .breadcrumbs a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+        
+        .breadcrumbs span {
+            color: var(--gray);
+        }
+        
+        .contact-hero {
+            padding: 60px 0;
+            background-color: var(--light);
+        }
+        
+        .contact-container {
+            display: flex;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+        
+        .contact-info {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .contact-details {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+        }
+        
+        .contact-details h3 {
+            color: var(--secondary);
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--light-gray);
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+        
+        .contact-item i {
+            color: var(--primary);
+            margin-right: 15px;
+            font-size: 20px;
+            width: 24px;
+        }
+        
+        .contact-map {
+            flex: 2;
+            min-width: 300px;
+            height: 500px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .contact-map iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        .requisites {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-top: 50px;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--secondary);
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-logo {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .footer-logo img {
+            height: 40px;
+            margin-right: 10px;
+        }
+        
+        .footer-about p {
+            margin-bottom: 20px;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        .footer-links h3, .footer-contact h3 {
+            font-size: 20px;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-links h3:after, .footer-contact h3:after {
+            content: '';
+            position: absolute;
+            width: 50px;
+            height: 2px;
+            background-color: var(--primary);
+            bottom: 0;
+            left: 0;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: var(--primary);
+            padding-left: 5px;
+        }
+        
+        .footer-contact p {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        .footer-contact i {
+            margin-right: 10px;
+            color: var(--primary);
+            width: 20px;
+        }
+        
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .social-icons a:hover {
+            background-color: var(--primary);
+            transform: translateY(-3px);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 14px;
+        }
+        
+        .footer-bottom-links {
+            margin-bottom: 15px;
+        }
+        
+        .footer-bottom-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        
+        .footer-bottom-links a:hover {
+            color: var(--primary);
+        }
+        
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .modal-content {
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            max-width: 500px;
+            width: 90%;
+            position: relative;
+        }
+        
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 24px;
+            cursor: pointer;
+            color: var(--gray);
+        }
+        
+        .modal h2 {
+            color: var(--secondary);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        /* Responsive */
+        @media (max-width: 992px) {
+            .about-content {
+                flex-direction: column;
+            }
+            
+            .about-image {
+                order: -1;
+            }
+            
+            .contact-container {
+                flex-direction: column;
+            }
+            
+            .contact-map {
+                height: 400px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-top {
+                flex-wrap: wrap;
+            }
+            
+            .contact-info {
+                order: 3;
+                width: 100%;
+                justify-content: space-between;
+                margin-top: 15px;
+            }
+            
+            .phone, .email {
+                font-size: 14px;
+            }
+            
+            .burger-menu {
+                display: block;
+            }
+            
+            .nav-menu {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: var(--secondary);
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            }
+            
+            .nav-menu.active {
+                display: flex;
+            }
+            
+            .nav-menu > li > a {
+                padding: 15px;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            }
+            
+            .dropdown-menu {
+                position: static;
+                opacity: 1;
+                visibility: visible;
+                transform: none;
+                box-shadow: none;
+                background-color: rgba(0, 0, 0, 0.1);
+                width: 100%;
+                display: none;
+            }
+            
+            .dropdown.active .dropdown-menu {
+                display: block;
+            }
+            
+            .dropdown-menu li a {
+                padding-left: 40px;
+            }
+            
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .hero p {
+                font-size: 18px;
+            }
+            
+            section {
+                padding: 60px 0;
+            }
+            
+            .section-title h2 {
+                font-size: 30px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero {
+                padding: 70px 0;
+            }
+            
+            .hero h1 {
+                font-size: 30px;
+            }
+            
+            .lead-form {
+                padding: 20px;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+            }
+            
+            .callback-btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <a href="index.html" class="logo">
+                    <!-- Вставьте логотип -->
+                    <i class="fas fa-car" style="font-size: 36px; color: var(--primary);"></i>
+                    <span>Автошкола "Блиц"</span>
+                </a>
+                
+                <div class="contact-info">
+                    <div class="phone">
+                        <a href="tel:+74952410680"><i class="fas fa-phone"></i> +7 (495) 241-06-80</a>
+                    </div>
+                    
+                    <button class="callback-btn" id="callbackBtnHeader">
+                        <i class="fas fa-phone-alt"></i> Заказать звонок
+                    </button>
+                    
+                    <div class="email">
+                        <a href="mailto:info@driveschool-moscow.ru">
+                            <i class="far fa-envelope"></i> info@driveschool-moscow.ru
+                        </a>
+                    </div>
+                </div>
+                
+                <button class="burger-menu" id="burgerMenu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <nav>
+            <div class="container">
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Главная</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="#">Обучение <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Категория B (механика, МКПП)</a></li>
+                            <li><a href="#">Категория B (автомат, АКПП)</a></li>
+                            <li><a href="#">Категория A</a></li>
+                            <li><a href="#">Онлайн обучение</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="#">Вакансии</a></li>
+                    <li><a href="#">Лицензии</a></li>
+                    <li><a href="about.html">Об автошколе</a></li>
+                    <li><a href="#">Статьи</a></li>
+                    <li><a href="#">Акции</a></li>
+                    <li><a href="contacts.html">Филиалы</a></li>
+                    <li><a href="#">Отзывы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                    <li><a href="#">Рассрочка</a></li>
+                    <li><a href="#">Цены</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>Автошкола "Блиц" в Москве</h1>
+                <p>Обучение на права категории B по доступной цене. Филиалы в каждом районе Москвы. Опытные инструкторы.</p>
+                
+                <div class="lead-form">
+                    <h3 class="form-title">Заполните форму и получите бесплатную диагностику</h3>
+                    <form id="heroForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Ваш телефон" required>
+                        </div>
+                        <button type="submit" class="submit-btn">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="container">
+                <div class="section-title">
+                    <h2>О нас</h2>
+                    <p>Автошкола "Блиц" - это современный учебный центр с многолетним опытом подготовки водителей. Мы предлагаем качественное обучение в удобное для вас время.</p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Почему выбирают нас?</h3>
+                        <p>Мы работаем на рынке образовательных услуг более 10 лет. За это время мы подготовили тысячи водителей, которые успешно сдали экзамены в ГИБДД и уверенно чувствуют себя на дороге.</p>
+                        <p>Наши инструкторы - опытные профессионалы с педагогическим стажем. Они найдут индивидуальный подход к каждому ученику и помогут преодолеть страх перед вождением.</p>
+                        <p>Современный автопарк, оборудованные классы и удобное расписание - все это делает обучение в нашей автошколе комфортным и эффективным.</p>
+                    </div>
+                    
+                    <div class="about-image">
+                        <!-- Вставьте изображение -->
+                        <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Автошкола Блиц">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Услуги Автошколы</h2>
+                    <p>Мы предлагаем полный спектр услуг по подготовке водителей различных категорий</p>
+                </div>
+                
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <h3>Категория B (механика)</h3>
+                        <p>Обучение вождению на автомобиле с механической коробкой передач. Полный курс теории и практики.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-car-side"></i>
+                        </div>
+                        <h3>Категория B (автомат)</h3>
+                        <p>Обучение на автомобиле с автоматической коробкой передач. Упрощенный курс для комфортного вождения.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-motorcycle"></i>
+                        </div>
+                        <h3>Категория A</h3>
+                        <p>Обучение вождению мотоцикла. Теория и практика на современных мотоциклах.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <h3>Онлайн обучение</h3>
+                        <p>Дистанционное изучение теории через современную онлайн-платформу. Учитесь в удобное время!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section id="team">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Наша команда</h2>
+                    <p>Опытные инструкторы и преподаватели с многолетним стажем работы</p>
+                </div>
+                
+                <div class="team-grid">
+                    <div class="team-card">
+                        <div class="team-img">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Инструктор">
+                        </div>
+                        <div class="team-info">
+                            <h3>Александр Петров</h3>
+                            <p>Старший инструктор</p>
+                            <p>Опыт работы: 15 лет. Специализация: подготовка к экзамену в ГИБДД.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="team-card">
+                        <div class="team-img">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Инструктор">
+                        </div>
+                        <div class="team-info">
+                            <h3>Мария Иванова</h3>
+                            <p>Инструктор по вождению</p>
+                            <p>Опыт работы: 8 лет. Специализация: обучение с нуля, работа с тревожными учениками.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="team-card">
+                        <div class="team-img">
+                            <img src="https://images.unsplash.com/photo-1556157382-2eda3e8a9944?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Преподаватель">
+                        </div>
+                        <div class="team-info">
+                            <h3>Сергей Семенов</h3>
+                            <p>Преподаватель теории</p>
+                            <p>Опыт работы: 12 лет. Автор методических материалов по ПДД.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Branches Section -->
+        <section class="branches" id="branches">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Филиалы</h2>
+                    <p>Наши филиалы расположены в каждом районе Москвы, рядом со станциями метро</p>
+                </div>
+                
+                <div class="branches-grid">
+                    <div class="branch-card">
+                        <div class="branch-icon">
+                            <i class="fas fa-subway"></i>
+                        </div>
+                        <h3>м. Китай-Город</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> ул. Маросейка, 15</p>
+                        <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                        <p><i class="fas fa-clock"></i> Пн-Пт: 9:00-21:00, Сб-Вс: 10:00-18:00</p>
+                    </div>
+                    
+                    <div class="branch-card">
+                        <div class="branch-icon">
+                            <i class="fas fa-subway"></i>
+                        </div>
+                        <h3>м. Проспект Мира</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Проспект Мира, 101</p>
+                        <p><i class="fas fa-phone"></i> +7 (495) 234-56-78</p>
+                        <p><i class="fas fa-clock"></i> Пн-Пт: 9:00-21:00, Сб-Вс: 10:00-18:00</p>
+                    </div>
+                    
+                    <div class="branch-card">
+                        <div class="branch-icon">
+                            <i class="fas fa-subway"></i>
+                        </div>
+                        <h3>м. Юго-Западная</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> ул. Покрышкина, 8</p>
+                        <p><i class="fas fa-phone"></i> +7 (495) 345-67-89</p>
+                        <p><i class="fas fa-clock"></i> Пн-Пт: 9:00-21:00, Сб-Вс: 10:00-18:00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="reviews">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Отзывы</h2>
+                    <p>Что говорят наши ученики о обучении в автошколе "Блиц"</p>
+                </div>
+                
+                <div class="reviews-slider">
+                    <div class="reviews-container" id="reviewsContainer">
+                        <div class="review-card">
+                            <div class="review-header">
+                                <div class="review-avatar">
+                                    <img src="https://images.unsplash.com/photo-1494790108755-2616b786d4d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Анна">
+                                </div>
+                                <div class="review-info">
+                                    <h4>Анна Смирнова</h4>
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p>"Очень благодарна автошколе "Блиц" и моему инструктору Александру! Боялась садиться за руль, но благодаря терпеливому и профессиональному подходу теперь вожу уверенно. Сдала экзамен с первого раза!"</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="add-review-btn" id="addReviewBtn">Оставить отзыв</button>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq" id="faq">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Часто задаваемые вопросы</h2>
+                    <p>Ответы на самые популярные вопросы об обучении в автошколе</p>
+                </div>
+                
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Сколько длится обучение на категорию B?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Обучение на категорию B длится 3 месяца. Это включает 134 часа теории и 56 часов практики вождения.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Можно ли оплачивать обучение в рассрочку?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Да, мы предлагаем беспроцентную рассрочку на весь период обучения. Первый взнос - 30% от стоимости, остальная сумма распределяется на равные платежи.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Как записаться на обучение?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Вы можете записаться на обучение онлайн через форму на сайте, по телефону +7 (495) 241-06-80 или при личном визите в любой наш филиал.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Какие документы нужны для поступления?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Для поступления необходимы: паспорт, медицинская справка по форме 003-В/у, 2 фотографии 3x4 см. Для иностранных граждан дополнительно требуется перевод паспорта.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section style="background-color: var(--primary); color: white; text-align: center;">
+            <div class="container">
+                <h2 style="font-size: 36px; margin-bottom: 20px;">Записаться на курсы вождения</h2>
+                <p style="font-size: 18px; max-width: 700px; margin: 0 auto 30px;">Оставьте заявку прямо сейчас и получите скидку 10% на первый месяц обучения!</p>
+                
+                <div class="lead-form" style="background-color: rgba(255, 255, 255, 0.95);">
+                    <h3 class="form-title" style="color: var(--secondary);">Заполните форму и получите бесплатную диагностику</h3>
+                    <form id="ctaForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Ваш телефон" required>
+                        </div>
+                        <button type="submit" class="submit-btn">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <i class="fas fa-car" style="font-size: 30px; color: var(--primary);"></i>
+                        <span>Автошкола "Блиц"</span>
+                    </div>
+                    <p>Автошкола "Блиц" в Москве - качественное обучение на права категории B по доступной цене. Филиалы в каждом районе города.</p>
+                    
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Разделы сайта</h3>
+                    <ul>
+                        <li><a href="#">Категория B (механика)</a></li>
+                        <li><a href="#">Категория B (автомат)</a></li>
+                        <li><a href="#">Категория A</a></li>
+                        <li><a href="#">Онлайн обучение</a></li>
+                        <li><a href="#">Цены</a></li>
+                        <li><a href="#">Акции</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Маросейка, 15</p>
+                    <p><i class="fas fa-phone"></i> +7 (495) 241-06-80</p>
+                    <p><i class="far fa-envelope"></i> info@driveschool-moscow.ru</p>
+                    
+                    <button class="callback-btn" id="callbackBtnFooter" style="margin-top: 15px;">
+                        <i class="fas fa-phone-alt"></i> Заказать звонок
+                    </button>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                </div>
+                <p>© 2025 Автошкола "Блиц". Все права защищены.</p>
+                <p>ИНН 1234567890 / ОГРН 1234567890123</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Callback -->
+    <div class="modal" id="callbackModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h2>Заказать обратный звонок</h2>
+            <form id="callbackForm">
+                <div class="form-group">
+                    <input type="text" placeholder="Ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Ваш телефон" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Ваш email (необязательно)">
+                </div>
+                <button type="submit" class="submit-btn">Отправить</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal for Review -->
+    <div class="modal" id="reviewModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeReviewModal">&times;</span>
+            <h2>Оставить отзыв</h2>
+            <form id="reviewForm">
+                <div class="form-group">
+                    <input type="text" placeholder="Ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <div style="margin-bottom: 10px;">Оценка:</div>
+                    <div class="stars" id="ratingStars" style="font-size: 24px; color: #ccc; cursor: pointer;">
+                        <i class="far fa-star" data-rating="1"></i>
+                        <i class="far fa-star" data-rating="2"></i>
+                        <i class="far fa-star" data-rating="3"></i>
+                        <i class="far fa-star" data-rating="4"></i>
+                        <i class="far fa-star" data-rating="5"></i>
+                    </div>
+                    <input type="hidden" id="ratingValue" value="5">
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Ваш телефон" required>
+                </div>
+                <button type="submit" class="submit-btn">Отправить отзыв</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        const burgerMenu = document.getElementById('burgerMenu');
+        const navMenu = document.getElementById('navMenu');
+        
+        burgerMenu.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Dropdown menus for mobile
+        const dropdowns = document.querySelectorAll('.dropdown > a');
+        dropdowns.forEach(dropdown => {
+            dropdown.addEventListener('click', (e) => {
+                if (window.innerWidth <= 768) {
+                    e.preventDefault();
+                    const parent = dropdown.parentElement;
+                    parent.classList.toggle('active');
+                }
+            });
+        });
+        
+        // FAQ Accordion
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                item.classList.toggle('active');
+                
+                const icon = question.querySelector('i');
+                if (item.classList.contains('active')) {
+                    icon.classList.remove('fa-plus');
+                    icon.classList.add('fa-times');
+                } else {
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-plus');
+                }
+            });
+        });
+        
+        // Modal functionality
+        const callbackModal = document.getElementById('callbackModal');
+        const reviewModal = document.getElementById('reviewModal');
+        const callbackBtns = document.querySelectorAll('#callbackBtnHeader, #callbackBtnFooter');
+        const addReviewBtn = document.getElementById('addReviewBtn');
+        const closeModal = document.getElementById('closeModal');
+        const closeReviewModal = document.getElementById('closeReviewModal');
+        
+        callbackBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                callbackModal.style.display = 'flex';
+            });
+        });
+        
+        addReviewBtn.addEventListener('click', () => {
+            reviewModal.style.display = 'flex';
+        });
+        
+        closeModal.addEventListener('click', () => {
+            callbackModal.style.display = 'none';
+        });
+        
+        closeReviewModal.addEventListener('click', () => {
+            reviewModal.style.display = 'none';
+        });
+        
+        // Close modal when clicking outside
+        window.addEventListener('click', (e) => {
+            if (e.target === callbackModal) {
+                callbackModal.style.display = 'none';
+            }
+            if (e.target === reviewModal) {
+                reviewModal.style.display = 'none';
+            }
+        });
+        
+        // Rating stars
+        const stars = document.querySelectorAll('#ratingStars i');
+        const ratingValue = document.getElementById('ratingValue');
+        
+        stars.forEach(star => {
+            star.addEventListener('click', () => {
+                const rating = star.getAttribute('data-rating');
+                ratingValue.value = rating;
+                
+                stars.forEach((s, index) => {
+                    if (index < rating) {
+                        s.classList.remove('far');
+                        s.classList.add('fas');
+                        s.style.color = '#ffc107';
+                    } else {
+                        s.classList.remove('fas');
+                        s.classList.add('far');
+                        s.style.color = '#ccc';
+                    }
+                });
+            });
+        });
+        
+        // Form submission
+        const forms = document.querySelectorAll('form');
+        forms.forEach(form => {
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                alert('Спасибо! Ваша заявка отправлена. Мы свяжемся с вами в ближайшее время.');
+                
+                // Reset forms
+                if (form.id === 'callbackForm') {
+                    callbackModal.style.display = 'none';
+                } else if (form.id === 'reviewForm') {
+                    reviewModal.style.display = 'none';
+                }
+                
+                form.reset();
+                
+                // Reset stars
+                stars.forEach(star => {
+                    star.classList.remove('fas');
+                    star.classList.add('far');
+                    star.style.color = '#ccc';
+                });
+                ratingValue.value = '5';
+                stars[4].classList.remove('far');
+                stars[4].classList.add('fas');
+                stars[4].style.color = '#ffc107';
+            });
+        });
+        
+        // Initialize reviews slider
+        let currentReview = 0;
+        const reviews = [
+            {
+                name: "Анна Смирнова",
+                avatar: "https://images.unsplash.com/photo-1494790108755-2616b786d4d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80",
+                rating: 5,
+                text: '"Очень благодарна автошколе "Блиц" и моему инструктору Александру! Боялась садиться за руль, но благодаря терпеливому и профессиональному подходу теперь вожу уверенно. Сдала экзамен с первого раза!"'
+            },
+            {
+                name: "Дмитрий Козлов",
+                avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80",
+                rating: 5,
+                text: '"Выбирал автошколу по отзывам и не ошибся. Отличные преподаватели, современные машины, удобное расписание. Особенно понравилась онлайн-платформа для изучения теории. Рекомендую!"'
+            },
+            {
+                name: "Елена Воробьева",
+                avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80",
+                rating: 4,
+                text: '"Хорошая автошкола с адекватными ценами. Инструктор Мария - просто золото! Очень спокойная и объясняет все доступно. Единственное, хотелось бы больше часов вождения в пакете."'
+            }
+        ];
+        
+        function renderReview(review) {
+            const reviewsContainer = document.getElementById('reviewsContainer');
+            const starsHtml = '<i class="fas fa-star"></i>'.repeat(review.rating);
+            
+            reviewsContainer.innerHTML = `
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">
+                            <img src="${review.avatar}" alt="${review.name}">
+                        </div>
+                        <div class="review-info">
+                            <h4>${review.name}</h4>
+                            <div class="stars">
+                                ${starsHtml}
+                            </div>
+                        </div>
+                    </div>
+                    <p>${review.text}</p>
+                </div>
+            `;
+        }
+        
+        // Initialize first review
+        renderReview(reviews[currentReview]);
+        
+        // Auto rotate reviews every 5 seconds
+        setInterval(() => {
+            currentReview = (currentReview + 1) % reviews.length;
+            renderReview(reviews[currentReview]);
+        }, 5000);
+    </script>
+</body>
+</html>
